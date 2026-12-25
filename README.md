@@ -1,13 +1,12 @@
 # ReelSave
 
-Приложение для macOS и Windows. Сохраняет видео, фото и MP3 из Instagram, а также видео и MP3 с YouTube. Видео сохраняется в H.264.
+Приложение для Mac с чипом Apple и для Windows. Сохраняет видео, фото и MP3 из Instagram, а также видео и MP3 с YouTube. Видео сохраняется в H.264.
 
 **[Скачать последнюю версию](https://github.com/Tamerlane12/reelsave/releases/latest)**
 
 | Система | Файл |
 |---|---|
 | Mac с чипом Apple (M1 и новее) | `ReelSave-…-mac-arm64.dmg` |
-| Mac с процессором Intel | `ReelSave-…-mac-x64.dmg` |
 | Windows 10 и 11, 64-бит | `ReelSave-…-windows-setup.exe` |
 | Windows без установки | `ReelSave-…-windows-portable.exe` |
 
